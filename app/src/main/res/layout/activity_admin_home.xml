@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F2F5"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingTop="20dp">
+
+        <!-- App Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Admin Panel"
+            android:textSize="26sp"
+            android:textColor="#0D1975"
+            android:textStyle="bold"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Button Section -->
+        <Button
+            android:id="@+id/btn_search"
+            style="@style/ModernButton"
+            android:text="Search Books" />
+
+        <Button
+            android:id="@+id/btn_add_book"
+            style="@style/ModernButton"
+            android:text="Add Book" />
+
+        <Button
+            android:id="@+id/btn_remove_book"
+            style="@style/ModernButton"
+            android:text="Remove Book" />
+
+        <Button
+            android:id="@+id/btn_update"
+            style="@style/ModernButton"
+            android:text="Update Book Info" />
+
+        <Button
+            android:id="@+id/btn_issue"
+            style="@style/ModernButton"
+            android:text="Issue Book to User" />
+
+        <Button
+            android:id="@+id/btn_return"
+            style="@style/ModernButton"
+            android:text="Return Book from User" />
+
+        <Button
+            android:id="@+id/btn_reissue"
+            style="@style/ModernButton"
+            android:text="Re-Issue Book" />
+
+        <Button
+            android:id="@+id/btn_collect_fine"
+            style="@style/ModernButton"
+            android:text="Collect Fine" />
+
+        <Button
+            android:id="@+id/btn_logout"
+            style="@style/ModernButton"
+            android:text="Log Out"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

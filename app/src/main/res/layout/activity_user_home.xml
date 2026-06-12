@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAFAFA"
+    android:gravity="center_horizontal"
+    android:padding="16dp">
+
+    <!-- App Bar -->
+<!--    <LinearLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="56dp"-->
+<!--        android:background="#0D1975"-->
+<!--        android:gravity="center_vertical"-->
+<!--        android:paddingStart="16dp">-->
+
+<!--        <TextView-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Library App"-->
+<!--            android:textColor="#FFFFFF"-->
+<!--            android:textSize="20sp"-->
+<!--            android:textStyle="bold" />-->
+<!--    </LinearLayout>-->
+
+    <ImageView
+        android:id="@+id/topImage"
+        android:layout_width="wrap_content"
+        android:layout_height="250dp"
+
+        android:layout_marginBottom="24dp"
+        android:src="@drawable/lib9" />
+    <!-- Spacer -->
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="30dp" />
+
+    <!-- USER HOME Heading -->
+    <TextView
+        android:id="@+id/user_home_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="USER HOME"
+        android:textColor="#0D1975"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp" />
+
+    <!-- Buttons -->
+    <Button
+        android:id="@+id/btn_search"
+        style="@style/ModernButton"
+        android:text="Search Books" />
+
+    <Button
+        android:id="@+id/btn_see_books"
+        style="@style/ModernButton"
+        android:text="See MY Books" />
+
+
+    <Button
+        android:id="@+id/btn_reissue"
+        style="@style/ModernButton"
+        android:text="Re-Issue Book" />
+
+    <Button
+        android:id="@+id/btn_logout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LOG OUT"
+        android:layout_marginLeft="100dp"
+        android:layout_marginRight="100dp"
+        android:textSize="15sp"
+        android:layout_marginTop="20dp"
+        android:background="@android:color/darker_gray"
+        android:textColor="#000000" />
+
+</LinearLayout>

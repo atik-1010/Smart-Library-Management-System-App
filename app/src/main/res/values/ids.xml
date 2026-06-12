@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnLogin" type="id" />
+    <item name="btn_see_books" type="id" />
+    <item name="btn_logout" type="id" />
+    <item name="btn_reissue" type="id" />
+    <item name="btn_search" type="id" />
+    <item name="user_home_title" type="id" />
+    <item name="btnRegisterAdmin" type="id" />
+</resources>

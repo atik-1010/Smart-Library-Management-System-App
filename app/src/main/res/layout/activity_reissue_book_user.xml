@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAFAFA">
+
+    <!-- Top Bar -->
+<!--    <RelativeLayout-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="56dp"-->
+<!--        android:background="#0D1D86"-->
+<!--        android:paddingStart="16dp"-->
+<!--        android:gravity="center_vertical">-->
+
+<!--        <TextView-->
+<!--            android:id="@+id/app_title"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="Library App"-->
+<!--            android:textColor="#FFFFFF"-->
+<!--            android:textStyle="bold"-->
+<!--            android:textSize="20sp" />-->
+<!--    </RelativeLayout>-->
+
+    <!-- Image at the Top -->
+    <ImageView
+        android:id="@+id/topImage"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="24dp"
+        android:src="@drawable/lib2" />
+
+    <!-- Form Area -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Re-ISSUE BOOK"
+            android:textColor="#0D1D86"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="30dp" />
+
+        <EditText
+            android:id="@+id/bookIdInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#888"
+            android:hint="Book ID"
+            android:minHeight="48dp"
+            android:textColorHint="#888" />
+
+        <EditText
+            android:id="@+id/cardNoInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="30dp"
+            android:backgroundTint="#888"
+            android:hint="Card No."
+            android:minHeight="48dp"
+            android:textColorHint="#888" />
+
+        <Button
+            android:id="@+id/reissueButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RE-ISSUE"
+            android:background="#DDDDDD"
+            android:textColor="#000" />
+    </LinearLayout>
+</LinearLayout>
